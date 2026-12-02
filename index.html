@@ -1,138 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Ward Wael Sbta — Computer Information Systems graduate focused on data analysis, IT support, and automation.">
-  <title>Ward Wael Sbta | Data & IT Portfolio</title>
-  <style>
-    :root{--bg:#0b1020;--panel:#121a2e;--muted:#aab5ca;--text:#f4f7fc;--accent:#6ee7c2;--line:rgba(255,255,255,.1)}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;background:radial-gradient(circle at 80% 0%,#1a3150 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-    header{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-    nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}
-    .navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}
-    .hero{padding:100px 0 76px;display:grid;grid-template-columns:1.5fr .8fr;gap:48px;align-items:center}
-    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
-    h1{font-size:clamp(42px,6vw,68px);line-height:1.08;letter-spacing:-2px;margin:18px 0}
-    h1 span{color:var(--accent)}.lead{font-size:18px;color:var(--muted);max-width:650px}
-    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:10px;font-weight:700;border:1px solid var(--line);transition:.2s}
-    .btn.primary{background:var(--accent);color:#07131a;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
-    .profile{background:linear-gradient(145deg,rgba(110,231,194,.14),rgba(18,26,46,.8));border:1px solid var(--line);border-radius:22px;padding:28px}
-    .monogram{width:82px;height:82px;border-radius:22px;background:var(--accent);color:#07131a;display:grid;place-items:center;font-size:28px;font-weight:900;margin-bottom:22px}
-    .profile p{color:var(--muted);margin:7px 0}.profile strong{color:var(--text)}
-    section{padding:54px 0}.section-title{font-size:28px;margin:0 0 8px}.section-sub{color:var(--muted);margin:0 0 28px}
-    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-    .card{background:rgba(18,26,46,.82);border:1px solid var(--line);border-radius:16px;padding:24px}
-    .card h3{margin:0 0 8px;font-size:19px}.card p,.card li{color:var(--muted)}
-    .card ul{padding-left:19px;margin-bottom:0}.taglist{display:flex;flex-wrap:wrap;gap:9px}
-    .tag{border:1px solid rgba(110,231,194,.25);background:rgba(110,231,194,.08);color:#c8fff0;border-radius:999px;padding:7px 12px;font-size:13px}
-    .timeline{border-left:2px solid rgba(110,231,194,.45);padding-left:22px;margin-left:8px}
-    .timeline .card{margin-bottom:16px}.date{font-size:13px;color:var(--accent);font-weight:700}
-    .contact{display:flex;flex-wrap:wrap;gap:14px}.contact a{color:var(--accent);overflow-wrap:anywhere}
-    footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13px}
-    @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:70px;gap:28px}.grid{grid-template-columns:1fr}.navlinks{gap:12px;font-size:12px}.navlinks a:nth-child(2){display:none}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ward Wael Sbta — Computer Information Systems graduate focused on data analysis, IT support and automation.">
+<meta name="theme-color" content="#0b1220">
+<title>Ward Wael Sbta | Data & Technology Portfolio</title>
+<style>
+:root{--bg:#0b1220;--surface:#111c2e;--surface2:#16263b;--text:#f4f7fb;--muted:#a8b6c9;--accent:#66e0bd;--line:#26364c;--max:1080px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#18334a 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b1220ed;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}nav{height:70px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:900;letter-spacing:1px}.logo span{color:var(--accent)}.navlinks{display:flex;gap:23px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}
+.hero{padding:94px 0 72px;display:grid;grid-template-columns:1.45fr .8fr;gap:54px;align-items:center}.kicker,.eyetag{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.hero h1{font-size:clamp(44px,7vw,74px);line-height:1.04;letter-spacing:-2.8px;margin:18px 0}.hero h1 span{color:var(--accent)}.intro{font-size:19px;color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border:1px solid var(--line);border-radius:10px;font-weight:750;font-size:14px;transition:.2s}.btn:hover{transform:translateY(-2px);border-color:var(--accent)}.btn.primary{background:var(--accent);color:#07151a;border-color:var(--accent)}
+.profile{padding:27px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#19364a,#111c2e 70%);box-shadow:0 22px 70px #0003}.avatar{width:72px;height:72px;border-radius:20px;background:var(--accent);color:#07151a;display:grid;place-items:center;font-size:25px;font-weight:900;margin-bottom:18px}.profile h2{font-size:20px;margin:0 0 12px}.fact{padding:10px 0;border-top:1px solid #ffffff15}.fact b{display:block;color:var(--accent);font-size:11px;letter-spacing:1px;text-transform:uppercase}.fact span{font-size:14px;color:#e4edf7}
+section{padding:54px 0}.section-head{margin-bottom:25px}.section-head small{color:var(--accent);font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.section-head h2{font-size:30px;letter-spacing:-.6px;margin:4px 0}.section-head p{margin:0;color:var(--muted)}.about{padding:25px 28px;background:var(--surface);border:1px solid var(--line);border-radius:16px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{padding:23px;background:var(--surface);border:1px solid var(--line);border-radius:16px;transition:.2s}.card:hover{border-color:#66e0bd70;transform:translateY(-2px)}.card h3{margin:7px 0 8px;font-size:19px}.card p{color:var(--muted);margin:0 0 14px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.tag{font-size:12px;color:#d5fff2;background:#66e0bd12;border:1px solid #66e0bd35;padding:5px 10px;border-radius:99px}
+.role{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.date{font-size:13px;color:var(--accent);font-weight:750}.card ul{margin:10px 0 0;padding-left:19px;color:var(--muted)}.card li{margin:5px 0}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skillbox{padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:14px}.skillbox h3{font-size:15px;margin:0 0 12px}.skillbox .tags{margin:0}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:18px}.muted{color:var(--muted)}.contactbox{padding:26px;background:linear-gradient(120deg,#173247,#111c2e);border:1px solid var(--line);border-radius:17px}.contactlinks{display:flex;gap:20px;flex-wrap:wrap;margin-top:13px}.contactlinks a{color:var(--accent);font-weight:700;overflow-wrap:anywhere}.contactlinks a:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:68px 0 42px;gap:28px}.grid,.edu{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.navlinks{gap:12px;font-size:12px}.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}}
+@media(max-width:430px){.skills{grid-template-columns:1fr}.wrap{width:calc(100% - 28px)}}
+</style>
 </head>
 <body>
-<header><div class="wrap"><nav>
-  <a class="brand" href="#home">WARD<span>.</span></a>
-  <div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
-</nav></div></header>
+<header><div class="wrap"><nav><a class="logo" href="#home">WARD<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav></div></header>
 <main class="wrap">
-  <section class="hero" id="home">
-    <div>
-      <div class="eyebrow">Computer Information Systems · Data & IT</div>
-      <h1>Hi, I'm Ward<br><span>Wael Sbta.</span></h1>
-      <p class="lead">A Computer Information Systems graduate interested in turning data into useful insights and helping teams work smarter through technology, analysis, and practical solutions.</p>
-      <div class="actions">
-        <a class="btn primary" href="Ward_Wael_Sbta_CV.pdf" download>Download CV ↓</a>
-        <a class="btn" href="#contact">Get in touch</a>
-      </div>
-    </div>
-    <aside class="profile">
-      <div class="monogram">WS</div>
-      <h2 style="margin:0 0 12px">Quick profile</h2>
-      <p><strong>Based in</strong><br>Jerusalem</p>
-      <p><strong>Education</strong><br>B.Tech & Applied Sciences — Computer Information Systems</p>
-      <p><strong>Focus</strong><br>Data Analysis · IT Support · Automation</p>
-      <p><strong>Languages</strong><br>Arabic · Hebrew · English</p>
-    </aside>
-  </section>
-
-  <section id="about">
-    <h2 class="section-title">About me</h2>
-    <p class="section-sub">A practical, detail-oriented approach to data and technology.</p>
-    <div class="card"><p style="margin:0;color:var(--muted)">I hold a Bachelor's degree in Technology and Applied Sciences, majoring in Computer Information Systems, from Al-Quds Open University (2025). I have a foundation in data analysis, reporting, data cleaning, IT support, and system coordination. I am looking for an entry-level opportunity in Data Analysis, IT Solutions, or Automation where I can contribute, learn, and grow.</p></div>
-  </section>
-
-  <section id="experience">
-    <h2 class="section-title">Experience</h2>
-    <p class="section-sub">Professional experience and transferable operational skills.</p>
-    <div class="timeline">
-      <div class="card">
-        <div class="date">2021 — Present</div>
-        <h3>Sales Associate · ZARA</h3>
-        <ul>
-          <li>Analyzed sales and inventory data to support stock planning and reduce shortages.</li>
-          <li>Used POS systems and digital tools to track transactions and daily reports.</li>
-          <li>Helped maintain accurate inventory records and product availability.</li>
-          <li>Worked with team members to achieve KPIs and operational targets.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2 class="section-title">Projects</h2>
-    <p class="section-sub">Academic and practical work.</p>
-    <div class="grid">
-      <article class="card">
-        <h3>Sales Data Analysis</h3>
-        <p>Analyzed retail datasets using Advanced Excel dashboards to identify trends and support data-informed decisions.</p>
-        <div class="taglist"><span class="tag">Advanced Excel</span><span class="tag">Dashboards</span><span class="tag">Data Analysis</span></div>
-      </article>
-      <article class="card">
-        <h3>Senior Assistance Application</h3>
-        <p>Developed a basic low-code application using AppSheet to support elderly users.</p>
-        <div class="taglist"><span class="tag">AppSheet</span><span class="tag">Low-Code</span><span class="tag">Application Development</span></div>
-      </article>
-    </div>
-  </section>
-
-  <section id="skills">
-    <h2 class="section-title">Technical skills</h2>
-    <p class="section-sub">Tools and technologies from my training and practical experience.</p>
-    <div class="card">
-      <div class="taglist">
-        <span class="tag">SQL</span><span class="tag">Advanced Excel</span><span class="tag">Pivot Tables</span>
-        <span class="tag">Dashboards</span><span class="tag">Tableau</span><span class="tag">Python · Beginner</span>
-        <span class="tag">PHP · Basic</span><span class="tag">HTML</span><span class="tag">CSS</span>
-        <span class="tag">AppSheet</span><span class="tag">IT Support</span><span class="tag">Hardware Troubleshooting</span>
-        <span class="tag">Software Troubleshooting</span><span class="tag">POS Systems</span><span class="tag">Data Cleaning</span>
-        <span class="tag">Business Intelligence</span>
-      </div>
-    </div>
-    <div class="grid" style="margin-top:18px">
-      <div class="card"><h3>Education</h3><p><strong style="color:var(--text)">Bachelor of Technology and Applied Sciences</strong><br>Major: Computer Information Systems<br>Al-Quds Open University · 2025</p></div>
-      <div class="card"><h3>Certification</h3><p><strong style="color:var(--text)">Data Analyst Certificate</strong><br>Tech Training College · 280 training hours<br>SQL, Advanced Excel, Python Foundations, Tableau, Data Cleaning, BI</p></div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2 class="section-title">Let's connect</h2>
-    <p class="section-sub">Interested in entry-level opportunities in data, IT, and automation.</p>
-    <div class="card contact">
-      <a href="mailto:ward.sbta@gmail.com">ward.sbta@gmail.com</a>
-      <a href="tel:+972542585518">054-258-5518</a>
-      <a href="https://www.linkedin.com/in/ward-sbta-11a423343/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="https://github.com/ward-sbta" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
-  </section>
-</main>
-<footer><div class="wrap">© 2026 Ward Wael Sbta · Personal Portfolio</div></footer>
-</body>
-</html>
+<section class="hero" id="home">
+<div><div class="kicker">Computer Information Systems · Data & IT</div><h1>Ward Wael<br><span>Sbta.</span></h1><p class="intro">I enjoy turning data into useful insights and using technology to solve practical problems. I’m looking for an entry-level opportunity in data analysis, IT support, or automation where I can contribute and keep growing.</p><div class="actions"><a class="btn primary" href="#projects">Explore my projects ↓</a><a class="btn" href="#contact">Get in touch</a></div></div>
+<aside class="profile"><div class="avatar">WS</div><h2>At a glance</h2><div class="fact"><b>Location</b><span>Jerusalem</span></div><div class="fact"><b>Education</b><span>Bachelor’s · Computer Information Systems</span></div><div class="fact"><b>Focus</b><span>SQL · Excel · Tableau · IT Support</span></div><div class="fact"><b>Languages</b><span>Arabic · Hebrew · English</span></div></aside>
+</section>
+<section id="about"><div class="section-head"><small>Introduction</small><h2>About me</h2><p>Analytical thinking combined with hands-on operational experience.</p></div><div class="about">I graduated from Al-Quds Open University with a Bachelor of Technology and Applied Sciences, majoring in Computer Information Systems (2025). My data analytics training covered SQL, Advanced Excel, Tableau, Python foundations, data cleaning, and Business Intelligence. My professional experience has also strengthened my attention to detail, teamwork, and understanding of sales and inventory operations. I’m motivated to apply these skills in a professional technology or analytics team.</div></section>
+<section id="projects"><div class="section-head"><small>Selected work</small><h2>Projects</h2><p>Academic and practical projects showcasing analysis and problem-solving.</p></div>
+<div class="grid">
+<article class="card"><div class="eyetag">SQL · Tableau</div><h3>Northwind Business Analysis</h3><p>Worked with the Northwind sample database to explore business data, analyze sales and profitability, and identify potential opportunities through SQL queries and Tableau visualizations.</p><div class="tags"><span class="tag">SQL</span><span class="tag">Tableau</span><span class="tag">Business Analysis</span></div></article>
+<article class="card"><div class="eyetag">Advanced Excel</div><h3>Retail Sales Analysis</h3><p>Analyzed retail datasets using Excel dashboards and Pivot Tables to explore trends and present findings in a clear, accessible format.</p><div class="tags"><span class="tag">Excel</span><span class="tag">Pivot Tables</span><span class="tag">Dashboards</span></div></article>
+<article class="card"><div class="eyetag">AppSheet · Low-code</div><h3>Senior Assistance Application</h3><p>Developed a basic low-code application designed to support elderly users with a simple, accessible digital experience.</p><div class="tags"><span class="tag">AppSheet</span><span class="tag">Low-Code Development</span></div></article>
+</div></section>
+<section id="experience"><div class="section-head"><small>Career</small><h2>Professional experience</h2><p>Operational experience and transferable analytical skills.</p></div><div class="card"><div class="role"><h3>Sales Associate · ZARA</h3><span class="date">2021 — Present</span></div><ul><li>Analyzed sales and inventory data to support stock planning and reduce shortages.</li><li>Used POS systems and digital tools to track transactions and daily reports.</li><li>Helped maintain accurate inventory records and product availability.</li><li>Collaborated with team members to achieve KPIs and operational targets.</li></ul></div></section>
+<section id="skills"><div class="section-head"><small>Toolkit</small><h2>Technical skills</h2><p>Tools and technologies from my education, training, and practical work.</p></div><div class="skills">
+<div class="skillbox"><h3>Data analytics</h3><div class="tags"><span class="tag">SQL</span><span class="tag">Advanced Excel</span><span class="tag">Pivot Tables</span><span class="tag">Dashboards</span><span class="tag">Data Cleaning</span><span class="tag">BI Basics</span></div></div>
+<div class="skillbox"><h3>Data visualization</h3><div class="tags"><span class="tag">Tableau</span><span class="tag">Excel Reporting</span></div></div>
+<div class="skillbox"><h3>Programming</h3><div class="tags"><span class="tag">Python · Beginner</span><span class="tag">PHP · Basic</span></div></div>
+<div class="skillbox"><h3>Web technologies</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div></div>
+<div class="skillbox"><h3>Low-code</h3><div class="tags"><span class="tag">AppSheet</span></div></div>
+<div class="skillbox"><h3>IT support</h3><div class="tags"><span class="tag">Hardware</span><span class="tag">Software Troubleshooting</span><span class="tag">POS Systems</span></div></div>
+</div></section>
+<section><div class="section-head"><small>Background</small><h2>Education & certification</h2></div><div class="edu"><div class="card"><div class="eyetag">2025</div><h3>Bachelor of Technology and Applied Sciences</h3><p><strong>Major: Computer Information Systems</strong></p><p class="muted">Al-Quds Open University</p></div><div class="card"><div class="eyetag">280 training hours</div><h3>Data Analyst Certificate</h3><p><strong>Tech Training College</strong></p><p class="muted">SQL, Advanced Excel, Python Foundations, Tableau, Data Cleaning, and Business Intelligence.</p></div></div></section>
+<section id="contact"><div class="section-head"><small>Get in touch</small><h2>Let’s connect</h2><p>Open to entry-level opportunities in data analysis, IT support, and automation.</p></div><div class="contactbox"><strong>Ward Wael Sbta</strong><div class="contactlinks"><a href="mailto:ward.sbta@gmail.com">Email</a><a href="tel:+972542585518">Phone</a><a href="https://www.linkedin.com/in/ward-sbta-11a423343/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/ward-sbta" target="_blank" rel="noopener">GitHub ↗</a></div></div></section>
+</main><footer><div class="wrap foot"><span>© 2026 Ward Wael Sbta</span><span>Personal data & technology portfolio</span></div></footer>
+</body></html>
